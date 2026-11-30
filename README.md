@@ -1,5 +1,13 @@
 # NeroOS
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mohamed-DN/Mohamed-DN/main/assets/ecosystem-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mohamed-DN/Mohamed-DN/main/assets/ecosystem-light.svg">
+  <img alt="NERO concept map: NeroNet connects, NeroFS stores, and NeroOS is a long-term unifying vision. All links are future integrations to design and verify." src="https://raw.githubusercontent.com/Mohamed-DN/Mohamed-DN/main/assets/ecosystem-light.svg" width="100%">
+</picture>
+
+*Building my dream, one system at a time.*
+
 **One OS. Any role. Every infrastructure.**
 
 > **Status: long-term vision / research only.** NeroOS is a dream I hope to build one day.
